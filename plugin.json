@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.agyembassy",
+	"version": "0.1.0",
+	"title": "Antigravity Embassy",
+	"description": "Bidirectional Pi Roam ↔ Google Antigravity (agy) embassy: zero-wake MCP reads/search/send for Gemini and automatic turn-ended wake-ups for Pi Roam.",
+	"requires": ["pi.harness", "pi.search", "pi.sessions", "pi.sign-in"]
+}
