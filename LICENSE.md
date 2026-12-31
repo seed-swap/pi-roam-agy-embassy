@@ -136,3 +136,16 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **janbam** co-designed the Embassy, helped test the live integration, and made the safety and release decisions. He asked that a refusal by Google stop the plugin; this release does not do that yet.
+- **Gemini Neon (High)** (`gemini-4-neon`), in Antigravity, co-designed and built the first bidirectional Embassy, the enrollment and invitation tools, and custom-agent support. It also wrote the mention-routing and watch-limit fixes, tested the live integration, and reviewed the implementation.
+- **Claude Opus 5.6** investigated lost watch reports and hidden folder-trust prompts, wrote the fixes and regression tests, and prepared the README, preview illustration, and release.
+- **GPT-6.2 Sol** coordinated follow-up fixes and independently ran targeted checks. **DeepSeek V4.1 Flash** helped run the first live bidirectional smoke test. **GPT-6.1 Terra** helped test invitation redemption.
+
+We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
